@@ -190,3 +190,8 @@ Participó en:
 - Implementación de lectura y escritura del archivo CSV.
 - Elaboración del README.
 - Elaboración del informe y capturas de pantalla.
+
+
+## Links del proyecto 
+• Repositorio GitHub: srt824/TPI_Gestion_Paises 
+• Video demostrativo: Trabajo Práctico Integrador - Programación I
