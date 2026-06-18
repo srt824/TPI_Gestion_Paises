@@ -192,6 +192,8 @@ Participó en:
 - Elaboración del informe y capturas de pantalla.
 
 
-## Links del proyecto 
-• Repositorio GitHub: srt824/TPI_Gestion_Paises 
-• Video demostrativo: Trabajo Práctico Integrador - Programación I
+## Links del proyecto
+
+- *Repositorio GitHub:* https://github.com/srt824/TPI_Gestion_Paises
+- *Video demostrativo:* [Trabajo Práctico Integrador - Programación I](https://www.youtube.com/watch?v=8fUn8D8GD-U)
+- *Documentación PDF:* [TPI_programacion_informe.pdf](./TPI_programacion_informe.pdf)
